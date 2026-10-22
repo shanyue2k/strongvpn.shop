@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="brandGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <!-- 背景圆角容器 -->
+  <rect width="32" height="32" rx="7" fill="url(#brandGradient)"/>
+  <!-- 导航同款 Strong VPN 盾牌与对勾矢量图标 -->
+  <path d="M16 25s6.5-3.25 6.5-8.125V10.25L16 7.8125 9.5 10.25v6.625c0 4.875 6.5 8.125 6.5 8.125z" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13.5625 16.875l1.625 1.625 3.25-3.25" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
